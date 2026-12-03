@@ -15,6 +15,7 @@ The Polish files are stored in this repo in the folder `poland/`.
 - `part_A_zipf.ipynb`: descriptive statistics for 2025 and Zipf's law (H1).
 - `part_B_diversity.ipynb`: diversity of names over time (H2), stability of the top-10.
 - `part_C_poland_forecast.ipynb`: Polish data, USA vs Poland, variables and a first logit test for the 2027 forecast.
+- `part_H2_hundred_years.ipynb: the hundred-year rule (H2), two-proportion z-test
 
 ## Setup
 Open a notebook in Google Colab: File → Open notebook → GitHub tab → paste this repo's URL.
